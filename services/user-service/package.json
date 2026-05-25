@@ -1,0 +1,23 @@
+{
+  "name": "user-service",
+  "version": "1.0.0",
+  "description": "User microservice for e-commerce clinic platform",
+  "main": "handler.js",
+  "scripts": {
+    "dev": "serverless offline --reloadHandler",
+    "build": "tsc",
+    "deploy": "serverless deploy"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.161",
+    "@types/node": "^25.9.1",
+    "serverless-offline": "^14.7.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "@middy/core": "^7.6.5",
+    "@middy/http-error-handler": "^7.6.5",
+    "@middy/http-json-body-parser": "^7.6.5"
+  }
+}
